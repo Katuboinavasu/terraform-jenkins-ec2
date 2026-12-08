@@ -2,7 +2,7 @@
 
 # Create Security Group
 resource "aws_security_group" "web_sg" {
-  name        = "terraform-web-sg"
+  name        = "terraform-ec2-automatic-creation"
   description = "Allow HTTP traffic"
 
   ingress {
